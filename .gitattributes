@@ -1,0 +1,5 @@
+05[[:space:]]-[[:space:]]VIDEOS[[:space:]]E[[:space:]]RENDERS[[:space:]]-[[:space:]]TESTES/RENDERIZADOS/releasezomtravado_render.mp4 filter=lfs diff=lfs merge=lfs -text
+06[[:space:]]-[[:space:]]BRANCH[[:space:]]-[[:space:]]DARIUSTRAP/master.mp4 filter=lfs diff=lfs merge=lfs -text
+07[[:space:]]-[[:space:]]MATERIAIS[[:space:]]SELECIONADOS/01[[:space:]]-[[:space:]]VIDEOS/C0005.MP4 filter=lfs diff=lfs merge=lfs -text
+07[[:space:]]-[[:space:]]MATERIAIS[[:space:]]SELECIONADOS/01[[:space:]]-[[:space:]]VIDEOS/C0017.MP4 filter=lfs diff=lfs merge=lfs -text
+07[[:space:]]-[[:space:]]MATERIAIS[[:space:]]SELECIONADOS/01[[:space:]]-[[:space:]]VIDEOS/C0011.MP4 filter=lfs diff=lfs merge=lfs -text

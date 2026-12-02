@@ -1,0 +1,10 @@
+﻿# PROJETO DARIUS - ATALHOS DE ORGANIZACAO
+Esta pasta e um painel de acesso. Os arquivos originais continuam em seus caminhos atuais.
+Nenhum video, audio, frame, mascara, script ou workflow foi movido, renomeado ou apagado.
+01 - Fontes e workflow: links para input e workflows. O uso de knotti.mp3 no corte final ainda nao foi confirmado.
+02 - Frames e mascaras: links para as pastas originais.
+03 - Testes e revisoes: links para as pastas de revisao e segmentacao.
+04 - Scripts: atalhos para scripts Python que continuam na raiz app; execute-os com o diretorio de trabalho C:\ComfyUI-CPU\app para preservar caminhos relativos.
+05 - Videos e renders: atalhos para videos de teste e renders existentes em app\output.
+06 - Montagens Knotti: atalhos para as montagens existentes em app\output.
+Nao mover os componentes do ComfyUI, venv, custom_nodes, models, temp, input ou output. Os atalhos podem ser removidos sem afetar os arquivos de destino.
